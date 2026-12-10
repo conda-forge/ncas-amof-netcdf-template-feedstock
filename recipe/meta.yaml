@@ -1,5 +1,5 @@
 {% set name = "ncas-amof-netcdf-template" %}
-{% set version = "2.6.1" %}
+{% set version = "2.6.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/ncas_amof_netcdf_template-{{ version }}.tar.gz
-  sha256: 050216730847beb06f1571528d718224adb3c0877957c38c951133d0f9521cd7
+  sha256: 00cfdfde4db5ea1bc000646b0e3c6dbaa7d672df42b82a603884c0ac4581cd8e
 
 build:
   noarch: python
